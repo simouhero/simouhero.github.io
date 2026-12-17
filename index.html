@@ -13,6 +13,7 @@
 <meta property="og:url" content="https://simouhero.github.io/">
 <meta property="og:type" content="profile">
 <meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
 <meta property="og:title" content="Mohammed Khezami, ingénieur full-stack Java / Angular">
 <meta property="og:description" content="Ingénieur full-stack à Casablanca. Un portfolio à explorer comme un ciel : six grands projets, racontés par son double en étoiles.">
 <meta property="og:image" content="https://simouhero.github.io/partage.jpg">
@@ -24,8 +25,8 @@
 <link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="fichiers/reem-kufi-latin-wght-normal-2ZJ34EBK.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Mohammed Khezami","jobTitle":"Ingénieur full-stack Java, Spring Boot et Angular","address":{"@type":"PostalAddress","addressLocality":"Casablanca","addressCountry":"MA"},"sameAs":["https://www.linkedin.com/in/mohammed-khezami/","https://github.com/Mohammed-Khzami"],"url":"https://simouhero.github.io/"}</script>
-<link rel="stylesheet" href="style-CXW6NMPH.css">
-<script defer src="app-NCLTKSLJ.js"></script>
+<link rel="stylesheet" href="style-VF2TIQIE.css">
+<script defer src="app-DWB6BLJX.js"></script>
 </head>
 <body>
 <main class="app gated" id="app">
@@ -37,56 +38,58 @@
 
   <h1 class="sr" id="h1">Mohammed Khezami, ingénieur full-stack Java / Angular</h1>
   <a class="brand" id="brand" href="#"><span id="brand-name"></span></a>
-  <button class="link explore-btn" id="explore-btn" aria-expanded="false" aria-controls="explore">Explorer</button>
-  <div class="lights" id="lights" role="group" aria-label="Les six histoires"></div>
+  <button class="link explore-btn" id="explore-btn" aria-expanded="false" aria-controls="explore" data-en="Explore">Explorer</button>
+  <div class="lights" id="lights" role="group" aria-label="Les six histoires" data-en-label="The six stories"></div>
   <p class="toast" id="toast" role="status"></p>
   <p class="sr" id="near" aria-live="polite"></p>
   <div class="corner">
-    <button class="link" id="play-btn" aria-expanded="false" aria-controls="play">Jouer</button>
-    <button class="link" id="replay">Le film</button>
-    <button class="round" id="sound" aria-pressed="false" aria-label="Son"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="waves" d="M15.5 9a4.2 4.2 0 010 6M18 6.5a8 8 0 010 11"/></svg></button>
+    <button class="link" id="play-btn" aria-expanded="false" aria-controls="play" data-en="Play">Jouer</button>
+    <button class="link" id="replay" data-en="The film">Le film</button>
+    <button class="link" data-lang></button>
+    <button class="round" id="sound" aria-pressed="false" aria-label="Son" data-en-label="Sound"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="waves" d="M15.5 9a4.2 4.2 0 010 6M18 6.5a8 8 0 010 11"/></svg></button>
   </div>
-  <button class="link back" id="back" hidden>Retour au ciel</button>
+  <button class="link back" id="back" hidden data-en="Back to the sky">Retour au ciel</button>
   <p class="foot place" id="foot-place"></p>
   <p class="foot links" id="foot-links"></p>
 
   <div class="explore" id="explore">
     <div class="veil" data-close></div>
-    <nav class="sheet" aria-label="Tout le contenu">
+    <nav class="sheet" aria-label="Tout le contenu" data-en-label="All the content">
       <header>
-        <h2>Tout le contenu</h2>
-        <p>La même chose que le ciel, sous forme de liste.</p>
-        <button class="arrow" id="tour-in">Faire la visite guidée</button>
+        <h2 data-en="All the content">Tout le contenu</h2>
+        <p data-en="The same things as the sky, as a list.">La même chose que le ciel, sous forme de liste.</p>
+        <button class="arrow" id="tour-in" data-en="Take the guided tour">Faire la visite guidée</button>
       </header>
       <div class="thread" id="thread"></div>
-      <p class="reach">Pour m’écrire : <a id="mail"></a></p>
+      <p class="reach"><span data-en="Write to me:">Pour m’écrire :</span> <a id="mail"></a></p>
+      <p class="credit" id="credit"></p>
     </nav>
   </div>
 
-  <section class="play" id="play" hidden aria-label="Jouer avec le ciel">
+  <section class="play" id="play" hidden aria-label="Jouer avec le ciel" data-en-label="Play with the sky">
     <form id="sky-form" autocomplete="off">
-      <h2><label for="word">Votre nom dans le ciel</label></h2>
-      <input id="word" type="text" maxlength="24" placeholder="Votre prénom, ou un mot" autocapitalize="words" spellcheck="false">
-      <div><button class="cta" value="sky">Créer sa constellation</button><button class="ghosted" value="write">L’écrire en étoiles</button></div>
+      <h2><label for="word" data-en="Your name in the sky">Votre nom dans le ciel</label></h2>
+      <input id="word" type="text" maxlength="24" placeholder="Votre prénom, ou un mot" data-en-placeholder="Your first name, or a word" autocapitalize="words" spellcheck="false">
+      <div><button class="cta" value="sky" data-en="Create my constellation">Créer sa constellation</button><button class="ghosted" value="write" data-en="Write it in stars">L’écrire en étoiles</button></div>
     </form>
-    <h3 id="moods-h">Ambiance</h3>
+    <h3 id="moods-h" data-en="Mood">Ambiance</h3>
     <div class="moods" id="moods" role="group" aria-labelledby="moods-h"></div>
-    <h3>À essayer</h3>
+    <h3 data-en="To try">À essayer</h3>
     <ul>
-      <li><button type="button" id="toy-strings"><b>Les cordes</b><small>Frôlez les fils, chacun a sa note</small></button></li>
-      <li class="moving"><button type="button" id="toy-hole"><b>Le trou noir</b><small>Maintenez le doigt ou le clic dans le ciel</small></button></li>
-      <li><button type="button" id="toy-comet"><b>Une comète</b><small></small></button></li>
-      <li><button type="button" id="toy-real"><b>Le vrai ciel de Casablanca</b><small>Les étoiles au-dessus de la ville, en ce moment</small></button></li>
-      <li><button type="button" id="toy-card"><b>Ma carte de visite</b><small>Mon portrait au recto, un QR code en étoiles au verso</small></button></li>
-      <li class="moving"><button type="button" id="toy-cinema"><b>Le planétarium</b><small>Tout s’efface, le ciel voyage et joue seul</small></button></li>
+      <li><button type="button" id="toy-strings"><b data-en="The strings">Les cordes</b><small data-en="Brush the threads, each has its note">Frôlez les fils, chacun a sa note</small></button></li>
+      <li class="moving"><button type="button" id="toy-hole"><b data-en="The black hole">Le trou noir</b><small data-en="Hold your finger or the mouse down in the sky: time itself slows down">Maintenez le doigt ou le clic dans le ciel : même le temps ralentit</small></button></li>
+      <li><button type="button" id="toy-comet"><b data-en="A comet">Une comète</b><small></small></button></li>
+      <li><button type="button" id="toy-real"><b data-en="The real sky over Casablanca">Le vrai ciel de Casablanca</b><small data-en="The stars above the city, right now">Les étoiles au-dessus de la ville, en ce moment</small></button></li>
+      <li><button type="button" id="toy-card"><b data-en="My business card">Ma carte de visite</b><small data-en="My portrait on the front, a QR code in stars on the back">Mon portrait au recto, un QR code en étoiles au verso</small></button></li>
+      <li class="moving"><button type="button" id="toy-cinema"><b data-en="The planetarium">Le planétarium</b><small data-en="Everything fades, the sky travels and the music takes over">Tout s’efface, le ciel voyage et la musique prend toute la place</small></button></li>
     </ul>
-    <p class="keys">Au clavier : flèches pour voyager, Entrée pour ouvrir, P pour le planétarium.</p>
+    <p class="keys" data-en="On the keyboard: arrows to travel, Enter to open, P for the planetarium.">Au clavier : flèches pour voyager, Entrée pour ouvrir, P pour le planétarium.</p>
   </section>
 
   <article class="panel" id="panel" hidden tabindex="-1"></article>
-  <div class="zoom" id="zoom" hidden role="dialog" aria-label="Image agrandie" tabindex="-1"></div>
+  <div class="zoom" id="zoom" hidden role="dialog" aria-label="Image agrandie" data-en-label="Enlarged image" tabindex="-1"></div>
 
-  <section class="log" id="log" hidden aria-label="Conversation"><div><h2>Notre conversation</h2><ol id="log-list"></ol></div></section>
+  <section class="log" id="log" hidden aria-label="Conversation"><div><h2 data-en="Our conversation">Notre conversation</h2><ol id="log-list"></ol></div></section>
 
   <div class="voice" id="voice">
     <p class="heard" id="heard"></p>
@@ -94,22 +97,23 @@
     <div class="tour welcome">
       <p id="who-ask"></p>
       <div class="chips" id="who" role="group" aria-labelledby="who-ask"></div>
-      <p class="also"><button class="link" id="tour">Tout visiter</button><button class="link" id="make">Créer ma constellation</button><button class="link" id="real">Le vrai ciel de Casablanca</button></p>
+      <p class="also"><button class="link" id="tour" data-en="Full tour">Tout visiter</button><button class="link" id="make" data-en="Create my constellation">Créer ma constellation</button><button class="link" id="real" data-en="The real sky over Casablanca">Le vrai ciel de Casablanca</button></p>
     </div>
     <form class="composer" id="ask" autocomplete="off">
-      <button type="button" class="round log-btn" id="log-btn" aria-label="Voir la conversation" aria-expanded="false" hidden><svg width="18" height="18" viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h8"/></svg></button>
-      <label class="sr" for="q">Votre question</label>
+      <button type="button" class="round log-btn" id="log-btn" aria-label="Voir la conversation" data-en-label="See the conversation" aria-expanded="false" hidden><svg width="18" height="18" viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h8"/></svg></button>
+      <label class="sr" for="q" data-en="Your question">Votre question</label>
       <input id="q" type="text" maxlength="200">
-      <button type="submit" class="mic" id="mic" aria-label="Dicter"><svg class="i-mic" width="20" height="20" viewBox="0 0 24 24"><rect x="9" y="3.5" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0013 0M12 18v3"/></svg><svg class="i-send" width="20" height="20" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+      <button type="submit" class="mic" id="mic" aria-label="Dicter" data-en-label="Dictate"><svg class="i-mic" width="20" height="20" viewBox="0 0 24 24"><rect x="9" y="3.5" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0013 0M12 18v3"/></svg><svg class="i-send" width="20" height="20" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
     </form>
-    <p class="hint" id="hint">Écrivez, ou touchez le micro. Les réponses sont préparées à l’avance.</p>
+    <p class="hint" id="hint" data-en="Type, or touch the microphone. Answers are prepared in advance.">Écrivez, ou touchez le micro. Les réponses sont préparées à l’avance.</p>
   </div>
 
-  <section class="firmament" id="firmament" hidden role="dialog" aria-label="Le vrai ciel de Casablanca"></section>
+  <section class="firmament" id="firmament" hidden role="dialog" aria-label="Le vrai ciel de Casablanca" data-en-label="The real sky over Casablanca"></section>
 
-  <section class="firmament cardview" id="carte" hidden role="dialog" aria-label="Carte de visite"></section>
+  <section class="firmament cardview" id="carte" hidden role="dialog" aria-label="Carte de visite" data-en-label="Business card"></section>
 
   <div class="gate" id="gate">
+    <button class="link tongue" data-lang></button>
     <p class="name"><span id="g-first">Mohammed</span> <span id="g-last">Khezami</span></p>
     <p class="lede" id="g-lede">Ingénieur full-stack à Casablanca. Je construis des logiciels solides, du serveur jusqu’à l’écran. Ouvert à toute opportunité, dans tous les secteurs.</p>
     <div class="go">
@@ -118,7 +122,7 @@
     </div>
     <p class="privacy" id="g-note"></p>
   </div>
-  <button class="link skip" id="skip" hidden>Passer le film</button>
+  <button class="link skip" id="skip" hidden data-en="Skip the film">Passer le film</button>
   <noscript><p class="noscript">Ingénieur full-stack à Casablanca. Un portfolio à explorer comme un ciel : six grands projets, racontés par son double en étoiles. Ce site a besoin de JavaScript. Mon CV : <a href="fichiers/cv-MXEU5KAL.pdf">le télécharger</a>.</p></noscript>
 </main>
 
