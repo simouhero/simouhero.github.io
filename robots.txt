@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://simouhero.github.io/sitemap.xml
