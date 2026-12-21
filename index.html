@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mohammed Khezami, ingénieur full-stack Java, Angular et React</title>
 <meta name="description" content="Ingénieur full-stack Java, Spring Boot, Angular et React à Casablanca, ouvert à toute opportunité. Six grands projets racontés comme un ciel à explorer.">
-<meta name="theme-color" content="#03050c">
+<meta name="theme-color" content="#02030a">
 <link rel="icon" href="icone.svg">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://api.web3forms.com; media-src 'self' blob:; manifest-src 'self'; base-uri 'none'; form-action 'self' mailto:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -23,13 +23,14 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="apple-touch-icon" href="icone-180.png">
 <link rel="manifest" href="site.webmanifest">
-<link rel="preload" href="undefined" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fichiers/mona-sans-latin-standard-normal-OCDL5MMG.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Mohammed Khezami","jobTitle":"Ingénieur full-stack Java, Spring Boot, Angular et React","address":{"@type":"PostalAddress","addressLocality":"Casablanca","addressCountry":"MA"},"sameAs":["https://www.linkedin.com/in/mohammed-khezami/","https://github.com/Mohammed-Khzami"],"url":"https://mohammedkhezami.com/"}</script>
-<link rel="stylesheet" href="style-IPCS6FXV.css">
-<script defer src="app-7LHNJ4A7.js"></script>
+<link rel="stylesheet" href="style-VMYYYT3O.css">
+<script defer fetchpriority="high" src="app-JQSUBELV.js"></script>
 </head>
 <body>
 <main class="app gated" id="app">
+  <div class="loader" id="loader" aria-hidden="true"><svg viewBox="6 3 109 90" aria-hidden="true"><g class="ln" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round"><path pathLength="1" style="--k:0.4" d="M14 78L14 25.4"/><path pathLength="1" style="--k:1.4" d="M19.17 23.85L36.71 50.49"/><path pathLength="1" style="--k:2.4" d="M45.29 50.49L62.5 24.35"/><path pathLength="1" style="--k:3.4" d="M68 26L68 45.4"/><path pathLength="1" style="--k:4.4" d="M68 60.6L68 78"/><path pathLength="1" style="--k:5.4" d="M73.13 47.39L92.93 25.73"/><path pathLength="1" style="--k:6.4" d="M73.6 58.14L97.81 80.32"/></g><g fill="currentColor"><circle style="--k:0" cx="14" cy="86" r="4.4"/><circle style="--k:1" cx="14" cy="16" r="5.8"/><circle style="--k:2" cx="41" cy="57" r="4.2"/><circle style="--k:3" cx="68" cy="16" r="6.4"/><circle style="--k:5" cx="68" cy="86" r="4.4"/><circle style="--k:4" cx="68" cy="53" r="4"/><circle style="--k:7" cx="104" cy="86" r="4.8"/></g><path class="spark" style="--k:6" fill="var(--light)" d="M100.00 5.50Q101.50 16.50 112.50 18.00Q101.50 19.50 100.00 30.50Q98.50 19.50 87.50 18.00Q98.50 16.50 100.00 5.50Z"/></svg><i></i></div>
   <div class="gl" id="gl" aria-hidden="true"></div>
   <div class="labels" id="labels"></div>
   <div class="letters" id="letters" aria-hidden="true"></div>
@@ -43,6 +44,7 @@
   <p class="toast" id="toast" role="status"></p>
   <p class="sr" id="near" aria-live="polite"></p>
   <div class="corner">
+    <button class="find" id="find-btn" aria-label="Rechercher" data-en-label="Search" aria-haspopup="dialog"><svg width="17" height="17" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/></svg><kbd id="find-kbd" aria-hidden="true">⌘K</kbd></button>
     <button class="link" id="play-btn" aria-expanded="false" aria-controls="play" data-en="Play with the sky">Jouer avec le ciel</button>
     <button class="link" id="replay" data-en="Watch the film">Voir le film</button>
     <a class="link" id="cv-top" download="CV-KHEZAMI-Mohammed.pdf">CV</a>
@@ -50,6 +52,8 @@
     <button class="link" data-lang></button>
     <button class="round" id="sound" aria-pressed="false" aria-label="Son" data-en-label="Sound"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="waves" d="M15.5 9a4.2 4.2 0 010 6M18 6.5a8 8 0 010 11"/></svg></button>
   </div>
+  <div class="peek" id="peek"></div>
+  <div class="read" id="read" aria-hidden="true"><i></i></div>
   <button class="link back" id="back" hidden data-en="Back to the sky">Retour au ciel</button>
   <p class="foot place" id="foot-place"></p>
   <p class="foot links" id="foot-links"></p>
@@ -96,6 +100,7 @@
   <div class="voice" id="voice">
     <p class="heard" id="heard"></p>
     <p class="caption" id="caption" aria-live="polite"></p>
+    <div class="dock">
     <div class="tour welcome">
       <p id="who-ask"></p>
       <div class="chips" id="who" role="group" aria-labelledby="who-ask"></div>
@@ -107,7 +112,24 @@
       <input id="q" type="text" maxlength="200">
       <button type="submit" class="mic" id="mic" aria-label="Dicter" data-en-label="Dictate"><svg class="i-mic" width="20" height="20" viewBox="0 0 24 24"><rect x="9" y="3.5" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0013 0M12 18v3"/></svg><svg class="i-send" width="20" height="20" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
     </form>
+    </div>
     <p class="hint" id="hint" data-en="Type, or touch the microphone. Answers are prepared in advance.">Écrivez, ou touchez le micro. Les réponses sont préparées à l’avance.</p>
+  </div>
+
+  <nav class="tabs" id="tabs" aria-label="Navigation">
+    <button type="button" data-tab="ciel"><svg viewBox="0 0 24 24"><path d="M12 3.5q.9 7.6 8.5 8.5-7.6.9-8.5 8.5-.9-7.6-8.5-8.5 7.6-.9 8.5-8.5z"/></svg><span data-en="Sky">Ciel</span></button>
+    <button type="button" data-tab="projets"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.8"/></svg><span data-en="Projects">Projets</span></button>
+    <button type="button" data-tab="jouer"><svg viewBox="0 0 24 24"><path d="M4.5 19.5l10-10"/><path d="M15.5 3.5v3.4M13.8 5.2h3.4M19.5 9v3M18 10.5h3"/></svg><span data-en="Play">Jouer</span></button>
+    <button type="button" data-tab="film"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="3.5"/><path d="M10.2 9.3v5.4l4.6-2.7z"/></svg><span data-en="Film">Le film</span></button>
+    <button type="button" data-tab="contact"><svg viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="3.5"/><path d="M5 8l7 5 7-5"/></svg><span>Contact</span></button>
+  </nav>
+
+  <div class="palette" id="palette" hidden role="dialog" aria-modal="true" aria-label="Recherche" data-en-label="Search">
+    <div class="pal-box">
+      <div class="pal-field"><svg width="18" height="18" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/></svg><input id="pal-q" type="text" role="combobox" aria-expanded="true" aria-controls="pal-list" aria-autocomplete="list" aria-label="Rechercher" data-en-label="Search" placeholder="Un projet, une technologie, une action" data-en-placeholder="A project, a technology, an action" autocomplete="off" spellcheck="false"><kbd>Esc</kbd></div>
+      <ul id="pal-list" role="listbox" aria-label="Résultats" data-en-label="Results"></ul>
+      <p class="pal-foot" data-en="Arrows to choose, Enter to open.">Flèches pour choisir, Entrée pour ouvrir.</p>
+    </div>
   </div>
 
   <section class="firmament" id="firmament" hidden role="dialog" aria-label="Le vrai ciel de Casablanca" data-en-label="The real sky over Casablanca"></section>
