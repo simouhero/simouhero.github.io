@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EBICS Transporter, by Mohammed Khezami</title>
+<meta name="description" content="The server through which a company sends its transfers to the bank and collects its statements.">
+<meta name="theme-color" content="#030303">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="../../../icone.svg">
+<link rel="apple-touch-icon" href="../../../icone-180.png">
+<link rel="canonical" href="https://mohammedkhezami.com/en/projects/ebics-transporter/">
+<link rel="alternate" hreflang="en" href="https://mohammedkhezami.com/en/projects/ebics-transporter/">
+<link rel="alternate" hreflang="fr" href="https://mohammedkhezami.com/projets/ebics-transporteur/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://mohammedkhezami.com/en/projects/ebics-transporter/">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="EBICS Transporter, by Mohammed Khezami">
+<meta property="og:description" content="The server through which a company sends its transfers to the bank and collects its statements.">
+<meta property="og:image" content="https://mohammedkhezami.com/partage/ebics-transporteur-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../../fichiers/mona-sans-latin-standard-normal-OCDL5MMG.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../page-4LD4KJKM.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"EBICS Transporter","description":"The server through which a company sends its transfers to the bank and collects its statements.","inLanguage":"en","url":"https://mohammedkhezami.com/en/projects/ebics-transporter/","image":"https://mohammedkhezami.com/partage/ebics-transporteur-en.jpg","author":{"@type":"Person","name":"Mohammed Khezami","jobTitle":"Full-stack engineer, Java, Spring Boot, Angular and React","url":"https://mohammedkhezami.com/"},"keywords":"Java 21, Spring Boot 3.2, Spring Cloud, JAXB, Bouncy Castle, Apache Santuario, EU DSS, PostgreSQL, RabbitMQ, Docker, Kubernetes"}</script>
+</head>
+<body>
+<a class="saut" href="#texte">Skip to content</a>
+<header class="haut"><a class="marque" href="../../../?lang=en"><svg viewBox="6 3 109 90" aria-hidden="true"><path d="M14 77.43L14 26.28M19.65 24.58L36.42 50.05M45.58 50.05L61.95 25.19M68 27.01L68 44.92M68 61.08L68 77.43M73.45 47.04L92.83 25.84M73.96 58.46L97.32 79.88" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round"/><g fill="currentColor"><circle cx="14" cy="86" r="5.37"/><circle cx="14" cy="16" r="7.08"/><circle cx="41" cy="57" r="5.12"/><circle cx="68" cy="16" r="7.81"/><circle cx="68" cy="86" r="5.37"/><circle cx="68" cy="53" r="4.88"/><circle cx="104" cy="86" r="5.86"/></g><path class="spark" d="M100.00 4.50Q101.62 16.38 113.50 18.00Q101.62 19.62 100.00 31.50Q98.38 19.62 86.50 18.00Q98.38 16.38 100.00 4.50Z" fill="var(--light)"/></svg><span>Khezami</span></a>
+<nav><a href="../../../en/projects/">Projects</a><a href="../../../fichiers/cv-LWSVGJDR.pdf" download="CV-KHEZAMI-Mohammed.pdf">CV</a><a href="../../../?lang=en#contact">Contact</a><a href="../../../projets/ebics-transporteur/" lang="fr" hreflang="fr">Français</a></nav></header>
+<main id="texte">
+<article>
+<div class="une"><img src="../../../etoiles/ebics-transporteur.webp" alt="" width="1600" height="900" fetchpriority="high">
+<div><h1>EBICS Transporter</h1><p class="mots">The server through which a company sends its transfers to the bank and collects its statements.</p>
+<p class="actions"><a class="fort" href="../../../?lang=en#ebics-transporteur">Explore in 3D</a></p></div></div>
+<dl class="chiffres"><div><dt>order types</dt><dd>19</dd></div><div><dt>protocol versions</dt><dd>2.5 and 3.0</dd></div></dl>
+<div class="corps">
+<section class="cle"><h2>The tricky part</h2><p>A file that fails must neither vanish nor block the ones behind it. Transfers go through RabbitMQ, with a dead-letter queue for the cases to retry.</p></section>
+<figure><svg viewBox="0 0 480 246" role="img" aria-label="The company sends a file to the EBICS server, which checks it and passes it on to the bank."><rect class="l" x="8" y="22" width="102" height="62" rx="4"/><text x="59" y="50" text-anchor="middle" class="">Company</text><text x="59" y="69" text-anchor="middle" class="s">its transfers</text><rect class="g" x="174" y="22" width="138" height="62" rx="4"/><text x="243" y="50" text-anchor="middle" class="">EBICS server</text><text x="243" y="69" text-anchor="middle" class="s">versions 2.5 and 3.0</text><rect class="l" x="370" y="22" width="102" height="62" rx="4"/><text x="421" y="50" text-anchor="middle" class="">Bank</text><text x="421" y="69" text-anchor="middle" class="s">its statements</text><line class="l" x1="110" y1="53" x2="174" y2="53"/><line class="l" x1="312" y1="53" x2="370" y2="53"/><circle r="4.5" class="m"><animateMotion path="M110 53H174" dur="1.6s" begin="0s" repeatCount="indefinite"/></circle><circle r="4.5" class="m"><animateMotion path="M312 53H370" dur="1.6s" begin="0.8s" repeatCount="indefinite"/></circle><path class="v d" d="M208 84V124M278 84V124"/><rect class="v" x="120" y="124" width="112" height="44" rx="4"/><rect class="v" x="254" y="124" width="112" height="44" rx="4"/><text x="176" y="143" text-anchor="middle" class="a">X.509 certificate</text><text x="176" y="159" text-anchor="middle" class="s">OCSP, CRL</text><text x="310" y="143" text-anchor="middle" class="a">Dead-letter queue</text><text x="310" y="159" text-anchor="middle" class="s">RabbitMQ</text><line class="g" x1="96" y1="196" x2="96" y2="212"/><line class="g" x1="112" y1="196" x2="112" y2="212"/><line class="g" x1="128" y1="196" x2="128" y2="212"/><line class="g" x1="144" y1="196" x2="144" y2="212"/><line class="g" x1="160" y1="196" x2="160" y2="212"/><line class="g" x1="176" y1="196" x2="176" y2="212"/><line class="g" x1="192" y1="196" x2="192" y2="212"/><line class="g" x1="208" y1="196" x2="208" y2="212"/><line class="g" x1="224" y1="196" x2="224" y2="212"/><line class="g" x1="240" y1="196" x2="240" y2="212"/><line class="g" x1="256" y1="196" x2="256" y2="212"/><line class="g" x1="272" y1="196" x2="272" y2="212"/><line class="g" x1="288" y1="196" x2="288" y2="212"/><line class="g" x1="304" y1="196" x2="304" y2="212"/><line class="g" x1="320" y1="196" x2="320" y2="212"/><line class="g" x1="336" y1="196" x2="336" y2="212"/><line class="g" x1="352" y1="196" x2="352" y2="212"/><line class="g" x1="368" y1="196" x2="368" y2="212"/><line class="g" x1="384" y1="196" x2="384" y2="212"/><text x="240" y="236" text-anchor="middle" class="s">19 order types</text></svg><figcaption>A file checked before it enters, never lost if it fails.</figcaption></figure>
+<section><h2>In detail</h2><ul class="points"><li>Single XML entry point, messages validated against an XSD schema</li><li>A005 and A006 signatures, E002 encryption, X002 authentication</li><li>X.509 certificates checked with OCSP and CRL</li><li>Rate limiting per IP address, transfers split into segments</li><li>Several banks on one server, Prometheus metrics</li></ul></section>
+<section><h2>Useful elsewhere</h2><p>Receiving sensitive files without losing a single one: logistics, healthcare, telecoms and public services depend on it every day.</p></section>
+<section><h2>Technologies</h2><ul class="puces"><li>Java 21</li><li>Spring Boot 3.2</li><li>Spring Cloud</li><li>JAXB</li><li>Bouncy Castle</li><li>Apache Santuario</li><li>EU DSS</li><li>PostgreSQL</li><li>RabbitMQ</li><li>Docker</li><li>Kubernetes</li></ul></section>
+<dl class="faits"><div><dt>For</dt><dd>Banque Populaire and CIH Bank</dd></div><div><dt>Period</dt><dd>2024 to 2026, started as an intern</dd></div></dl>
+</div>
+<nav class="suite" aria-label="Next project"><a href="../../../en/projects/ai-categorisation/"><small>Next project</small><b>AI categorisation</b></a><a class="tous" href="../../../en/projects/">All projects</a></nav>
+</article>
+</main>
+<footer class="bas"><h2>A job, a project, an idea?</h2>
+<p><a class="fort" href="../../../?lang=en#contact">Write to me</a></p>
+<ul><li><a href="mailto:mohammed.khezamii@gmail.com">mohammed.khezamii@gmail.com</a></li><li><a href="tel:+212616358321">+212 6 16 35 83 21</a></li><li><a href="https://www.linkedin.com/in/mohammed-khezami/">LinkedIn</a></li><li><a href="https://github.com/Mohammed-Khzami">GitHub</a></li></ul></footer>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FastLoan, by Mohammed Khezami</title>
+<meta name="description" content="The corporate lending platform of Saham Bank, adapted for three of the group’s subsidiaries.">
+<meta name="theme-color" content="#030303">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="../../../icone.svg">
+<link rel="apple-touch-icon" href="../../../icone-180.png">
+<link rel="canonical" href="https://mohammedkhezami.com/en/projects/fastloan/">
+<link rel="alternate" hreflang="en" href="https://mohammedkhezami.com/en/projects/fastloan/">
+<link rel="alternate" hreflang="fr" href="https://mohammedkhezami.com/projets/fastloan/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://mohammedkhezami.com/en/projects/fastloan/">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="FastLoan, by Mohammed Khezami">
+<meta property="og:description" content="The corporate lending platform of Saham Bank, adapted for three of the group’s subsidiaries.">
+<meta property="og:image" content="https://mohammedkhezami.com/partage/fastloan-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../../fichiers/mona-sans-latin-standard-normal-OCDL5MMG.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../page-4LD4KJKM.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"FastLoan","description":"The corporate lending platform of Saham Bank, adapted for three of the group’s subsidiaries.","inLanguage":"en","url":"https://mohammedkhezami.com/en/projects/fastloan/","image":"https://mohammedkhezami.com/partage/fastloan-en.jpg","author":{"@type":"Person","name":"Mohammed Khezami","jobTitle":"Full-stack engineer, Java, Spring Boot, Angular and React","url":"https://mohammedkhezami.com/"},"keywords":"Java 17, Spring Boot 3.4, Spring Cloud Gateway, OpenFeign, Camunda, PostgreSQL, Redis, Angular 19, PrimeNG"}</script>
+</head>
+<body>
+<a class="saut" href="#texte">Skip to content</a>
+<header class="haut"><a class="marque" href="../../../?lang=en"><svg viewBox="6 3 109 90" aria-hidden="true"><path d="M14 77.43L14 26.28M19.65 24.58L36.42 50.05M45.58 50.05L61.95 25.19M68 27.01L68 44.92M68 61.08L68 77.43M73.45 47.04L92.83 25.84M73.96 58.46L97.32 79.88" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round"/><g fill="currentColor"><circle cx="14" cy="86" r="5.37"/><circle cx="14" cy="16" r="7.08"/><circle cx="41" cy="57" r="5.12"/><circle cx="68" cy="16" r="7.81"/><circle cx="68" cy="86" r="5.37"/><circle cx="68" cy="53" r="4.88"/><circle cx="104" cy="86" r="5.86"/></g><path class="spark" d="M100.00 4.50Q101.62 16.38 113.50 18.00Q101.62 19.62 100.00 31.50Q98.38 19.62 86.50 18.00Q98.38 16.38 100.00 4.50Z" fill="var(--light)"/></svg><span>Khezami</span></a>
+<nav><a href="../../../en/projects/">Projects</a><a href="../../../fichiers/cv-LWSVGJDR.pdf" download="CV-KHEZAMI-Mohammed.pdf">CV</a><a href="../../../?lang=en#contact">Contact</a><a href="../../../projets/fastloan/" lang="fr" hreflang="fr">Français</a></nav></header>
+<main id="texte">
+<article>
+<div class="une"><img src="../../../etoiles/fastloan.webp" alt="" width="1600" height="900" fetchpriority="high">
+<div><h1>FastLoan</h1><p class="mots">The corporate lending platform of Saham Bank, adapted for three of the group’s subsidiaries.</p>
+<p class="actions"><a class="fort" href="../../../?lang=en#fastloan">Explore in 3D</a></p></div></div>
+<dl class="chiffres"><div><dt>phases per file</dt><dd>11</dd></div><div><dt>business roles</dt><dd>19</dd></div><div><dt>automated tests</dt><dd>1,000+</dd></div></dl>
+<div class="corps">
+<section class="cle"><h2>The tricky part</h2><p>Completing a task touches two systems that share no transaction. If the second one fails, the file is flagged, then a scheduled job reads it back from Camunda to put it right. The failure isn’t prevented: the system knows how to recover on its own.</p></section>
+<figure><svg viewBox="0 0 480 232" role="img" aria-label="The six steps of a file, held by Camunda, with their mirror in the database."><text x="8" y="22" text-anchor="start" class="k">Camunda</text><path class="g" d="M40 74Q240 34 440 74"/><line class="d" x1="40" y1="108" x2="40" y2="166"/><circle class="p" cx="40" cy="74" r="8"/><text x="40" y="101" text-anchor="middle" class="">Initiate</text><line class="d" x1="120" y1="95.2" x2="120" y2="166"/><circle class="p" cx="120" cy="61.2" r="8"/><text x="120" y="88.2" text-anchor="middle" class="">Build</text><line class="d" x1="200" y1="88.8" x2="200" y2="166"/><circle class="p" cx="200" cy="54.8" r="8"/><text x="200" y="81.8" text-anchor="middle" class="">Check</text><line class="d" x1="280" y1="88.8" x2="280" y2="166"/><circle class="p" cx="280" cy="54.8" r="8"/><text x="280" y="81.8" text-anchor="middle" class="">Decide</text><line class="d" x1="360" y1="95.2" x2="360" y2="166"/><circle class="p" cx="360" cy="61.2" r="8"/><text x="360" y="88.2" text-anchor="middle" class="">Approve</text><line class="d" x1="440" y1="108" x2="440" y2="166"/><circle class="p" cx="440" cy="74" r="8"/><text x="440" y="101" text-anchor="middle" class="">Notify</text><circle r="4.5" class="m"><animateMotion path="M40 74Q240 34 440 74" dur="7s" begin="0s" repeatCount="indefinite"/></circle><rect class="l" x="8" y="166" width="440" height="34" rx="4"/><text x="228" y="188" text-anchor="middle" class="s">Database: the file’s mirror</text><path class="v d" d="M448 183C478 183 478 74 452 74"/><text x="448" y="224" text-anchor="end" class="a">automatic read-back if they differ</text></svg><figcaption>Camunda is the authority. The local database mirrors it, and is read back when it falls behind.</figcaption></figure>
+<section><h2>In detail</h2><ul class="points"><li>BPMN process with 10 user tasks, run by Camunda</li><li>5 Spring Boot services: Spring Cloud Gateway BFF, orchestration, business core, reference data and shared library</li><li>Complete file: credit lines, guarantees, attachments, reservations, profitability (ROE), Excel exports</li><li>Angular 19 front end with more than 60 components, from initiation to dashboard</li><li>OAuth2 access scoped to each person, auditing with Spring AOP</li><li>Flyway migrations, SonarQube, Kubernetes delivery with Jenkins</li></ul></section>
+<section><h2>Useful elsewhere</h2><p>A file that goes from hand to hand, with rules and deadlines: an insurance claim, a hospital admission, a permit at the town hall. The mechanics are the same.</p></section>
+<section><h2>Technologies</h2><ul class="puces"><li>Java 17</li><li>Spring Boot 3.4</li><li>Spring Cloud Gateway</li><li>OpenFeign</li><li>Camunda</li><li>PostgreSQL</li><li>Redis</li><li>Angular 19</li><li>PrimeNG</li></ul></section>
+<dl class="faits"><div><dt>For</dt><dd>Saham Bank: Saham Leasing, Saham Offshore, Dar Al Amane</dd></div><div><dt>Period</dt><dd>2024 to 2026</dd></div></dl>
+</div>
+<nav class="suite" aria-label="Next project"><a href="../../../en/projects/engagement-portal/"><small>Next project</small><b>Engagement Portal</b></a><a class="tous" href="../../../en/projects/">All projects</a></nav>
+</article>
+</main>
+<footer class="bas"><h2>A job, a project, an idea?</h2>
+<p><a class="fort" href="../../../?lang=en#contact">Write to me</a></p>
+<ul><li><a href="mailto:mohammed.khezamii@gmail.com">mohammed.khezamii@gmail.com</a></li><li><a href="tel:+212616358321">+212 6 16 35 83 21</a></li><li><a href="https://www.linkedin.com/in/mohammed-khezami/">LinkedIn</a></li><li><a href="https://github.com/Mohammed-Khzami">GitHub</a></li></ul></footer>
+</body>
+</html>
