@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Catégorisation par IA, par Mohammed Khezami</title>
-<meta name="description" content="Le classement automatique des opérations d’un relevé, pour l’application de gestion de budget de Bank of Africa.">
+<title>Catégorisation bancaire par IA en Java | Mohammed Khezami</title>
+<meta name="description" content="Le classement automatique des opérations d’un relevé, pour l’application de gestion de budget de Bank of Africa. Avec Java 21, Spring Boot, Deeplearning4j et LangChain4j.">
 <meta name="theme-color" content="#030303">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-m3peN9tFXIbTzR3souAkKr218n4lvK58HFjE/uXyzOU='; style-src 'self'; img-src 'self' https://mohammedkhezami.goatcounter.com; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" href="../../icone.svg">
 <link rel="apple-touch-icon" href="../../icone-180.png">
@@ -17,24 +17,32 @@
 <meta property="og:url" content="https://mohammedkhezami.com/projets/categorisation-par-ia/">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="Catégorisation par IA, par Mohammed Khezami">
-<meta property="og:description" content="Le classement automatique des opérations d’un relevé, pour l’application de gestion de budget de Bank of Africa.">
+<meta property="og:description" content="Le classement automatique des opérations d’un relevé, pour l’application de gestion de budget de Bank of Africa. Avec Java 21, Spring Boot, Deeplearning4j et LangChain4j.">
 <meta property="og:image" content="https://mohammedkhezami.com/partage/categorisation-par-ia.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="../../fichiers/mona-sans-latin-standard-normal-OCDL5MMG.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../page-4LD4KJKM.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Catégorisation par IA","description":"Le classement automatique des opérations d’un relevé, pour l’application de gestion de budget de Bank of Africa.","inLanguage":"fr","url":"https://mohammedkhezami.com/projets/categorisation-par-ia/","image":"https://mohammedkhezami.com/partage/categorisation-par-ia.jpg","author":{"@type":"Person","name":"Mohammed Khezami","jobTitle":"Ingénieur full-stack Java, Spring Boot, Angular et React","url":"https://mohammedkhezami.com/"},"keywords":"Java 21, Spring Boot 3.2, Deeplearning4j, LangChain4j, PostgreSQL, Flyway, Spring Cloud"}</script>
+<link rel="stylesheet" href="../../page-AJBQUHIX.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CreativeWork","name":"Catégorisation par IA","description":"Le classement automatique des opérations d’un relevé, pour l’application de gestion de budget de Bank of Africa.","inLanguage":"fr","url":"https://mohammedkhezami.com/projets/categorisation-par-ia/","image":"https://mohammedkhezami.com/partage/categorisation-par-ia.jpg","author":{"@type":"Person","@id":"https://mohammedkhezami.com/#moi","name":"Mohammed Khezami","url":"https://mohammedkhezami.com/"},"keywords":"Java 21, Spring Boot 3.2, Deeplearning4j, LangChain4j, PostgreSQL, Flyway, Spring Cloud"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Mohammed Khezami","item":"https://mohammedkhezami.com/fr/"},{"@type":"ListItem","position":2,"name":"Projets","item":"https://mohammedkhezami.com/projets/"},{"@type":"ListItem","position":3,"name":"Catégorisation par IA","item":"https://mohammedkhezami.com/projets/categorisation-par-ia/"}]}]}</script>
+<script>(function(d,l){var vus={},K='khezami-sans-compter',non=l.hostname!=="mohammedkhezami.com"||navigator.webdriver;
+try{if(l.hash==='#sans-compter')localStorage.setItem(K,1);non=non||localStorage.getItem(K)}catch(e){}
+window.compte=function(p,geste){if(non||vus[p])return;vus[p]=1;var q=new URLSearchParams({p:p,s:[screen.width,screen.height,devicePixelRatio||1].join(),rnd:Math.random().toString(36).slice(2)}),r=d.referrer;
+if(geste)q.set('e','true');else{q.set('t',d.title);if(r&&new URL(r).hostname!==l.hostname)q.set('r',r)}new Image().src="https://mohammedkhezami.goatcounter.com/count?"+q};
+var noms={enter:'Entrée : film avec le son',quiet:'Entrée : film sans le son',direct:'Entrée directe'};
+addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a,button'),h=a&&a.href||'';if(!a||e.defaultPrevented)return;
+var n=noms[a.id]||(/\/cv-[^/]*pdf$/.test(h)?'CV téléchargé':/\/journal-[^/]*pdf$/.test(h)?'Journal de mission téléchargé':/linkedin\.com/.test(h)?'LinkedIn':/github\.com/.test(h)?'GitHub':/^mailto:/.test(h)?'Email':/^tel:/.test(h)?'Téléphone':'');if(n)compte(n,1)});
+compte(l.pathname)})(document,location)</script>
 </head>
 <body>
 <a class="saut" href="#texte">Aller au contenu</a>
-<header class="haut"><a class="marque" href="../../?lang=fr"><svg viewBox="6 3 109 90" aria-hidden="true"><path d="M14 77.43L14 26.28M19.65 24.58L36.42 50.05M45.58 50.05L61.95 25.19M68 27.01L68 44.92M68 61.08L68 77.43M73.45 47.04L92.83 25.84M73.96 58.46L97.32 79.88" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round"/><g fill="currentColor"><circle cx="14" cy="86" r="5.37"/><circle cx="14" cy="16" r="7.08"/><circle cx="41" cy="57" r="5.12"/><circle cx="68" cy="16" r="7.81"/><circle cx="68" cy="86" r="5.37"/><circle cx="68" cy="53" r="4.88"/><circle cx="104" cy="86" r="5.86"/></g><path class="spark" d="M100.00 4.50Q101.62 16.38 113.50 18.00Q101.62 19.62 100.00 31.50Q98.38 19.62 86.50 18.00Q98.38 16.38 100.00 4.50Z" fill="var(--light)"/></svg><span>Khezami</span></a>
-<nav><a href="../../projets/">Projets</a><a href="../../fichiers/cv-LWSVGJDR.pdf" download="CV-KHEZAMI-Mohammed.pdf">CV</a><a href="../../?lang=fr#contact">Contact</a><a href="../../en/projects/ai-categorisation/" lang="en" hreflang="en">English</a></nav></header>
+<header class="haut"><a class="marque" href="../../fr/" aria-label="Khezami"><svg viewBox="6 3 109 90" aria-hidden="true"><path d="M14 77.43L14 26.28M19.65 24.58L36.42 50.05M45.58 50.05L61.95 25.19M68 27.01L68 44.92M68 61.08L68 77.43M73.45 47.04L92.83 25.84M73.96 58.46L97.32 79.88" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round"/><g fill="currentColor"><circle cx="14" cy="86" r="5.37"/><circle cx="14" cy="16" r="7.08"/><circle cx="41" cy="57" r="5.12"/><circle cx="68" cy="16" r="7.81"/><circle cx="68" cy="86" r="5.37"/><circle cx="68" cy="53" r="4.88"/><circle cx="104" cy="86" r="5.86"/></g><path class="spark" d="M100.00 4.50Q101.62 16.38 113.50 18.00Q101.62 19.62 100.00 31.50Q98.38 19.62 86.50 18.00Q98.38 16.38 100.00 4.50Z" fill="var(--light)"/></svg><span>Khezami</span></a>
+<nav><a class="p" href="../../projets/">Projets</a><a href="../../profil/">Profil</a><a href="../../fichiers/cv-LWSVGJDR.pdf" download="CV-KHEZAMI-Mohammed.pdf">CV</a><a href="../../fr/#contact">Contact</a><a href="../../en/projects/ai-categorisation/" lang="en" hreflang="en">English</a></nav></header>
 <main id="texte">
 <article>
 <div class="une"><img src="../../etoiles/categorisation-par-ia.webp" alt="" width="1600" height="900" fetchpriority="high">
 <div><h1>Catégorisation par IA</h1><p class="mots">Le classement automatique des opérations d’un relevé, pour l’application de gestion de budget de Bank of Africa.</p>
-<p class="actions"><a class="fort" href="../../?lang=fr#categorisation-par-ia">Explorer en 3D</a></p></div></div>
+<p class="actions"><a class="fort" href="../../fr/#categorisation-par-ia">Explorer en 3D</a></p></div></div>
 <dl class="chiffres"><div><dt>stratégies en cascade</dt><dd>3</dd></div><div><dt>points d’entrée REST</dt><dd>26</dd></div></dl>
 <div class="corps">
 <section class="cle"><h2>Le point délicat</h2><p>L’ordre est économique. La couche la moins chère répond d’abord, et le modèle de langage ne voit que ce que les deux premières n’ont pas su trancher. Ses réponses sont gardées en cache et ses appels plafonnés.</p></section>
@@ -48,7 +56,7 @@
 </article>
 </main>
 <footer class="bas"><h2>Un poste, un projet, une idée ?</h2>
-<p><a class="fort" href="../../?lang=fr#contact">M’écrire</a></p>
-<ul><li><a href="mailto:mohammed.khezamii@gmail.com">mohammed.khezamii@gmail.com</a></li><li><a href="tel:+212616358321">+212 6 16 35 83 21</a></li><li><a href="https://www.linkedin.com/in/mohammed-khezami/">LinkedIn</a></li><li><a href="https://github.com/Mohammed-Khzami">GitHub</a></li></ul></footer>
+<p><a class="fort" href="../../fr/#contact">M’écrire</a></p>
+<ul><li><a href="mailto:mohammed.khezamii@gmail.com">mohammed.khezamii@gmail.com</a></li><li><a href="tel:+212616358321">+212 6 16 35 83 21</a></li><li><a href="https://www.linkedin.com/in/mohammed-khezami/">LinkedIn</a></li><li><a href="https://github.com/Mohammed-Khzami">GitHub</a></li></ul><p class="note">Visites comptées sans cookie.</p></footer>
 </body>
 </html>
